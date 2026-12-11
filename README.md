@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm chayma</h1>
 <br/>
 
-💻 A Computer Engineering student, specializing in **Cybersecurity and Digital Trust**<br/>
+💻 A Computer Engineer, specializing in **Cybersecurity and Digital Trust**<br/>
 🌱 Passionate about building secure and resilient systems, with a strong interest in the intersection of **Cloud Infrastructure, Artificial Intelligence, and Cybersecurity**<br/>
 ⚡ Fun fact: Your brain is essentially a 3D printer for your reality—the blueprints you feed it with your thoughts today are what it will build into your tomorrow<br/>
 
